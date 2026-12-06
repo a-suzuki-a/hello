@@ -16,5 +16,7 @@ CREATE TABLE students_courses (
                                   student_id INT DEFAULT NULL,
                                   course VARCHAR(100) DEFAULT NULL,
                                   start_date DATE DEFAULT NULL,
-                                  schedule_end_date DATE DEFAULT NULL
+                                  schedule_end_date DATE DEFAULT NULL,
+                                  status VARCHAR(100) DEFAULT NULL
+
 );
